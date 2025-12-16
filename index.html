@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milkman Service Portal</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#home" class="logo">
+        <img src="assets/images/logo.png" alt="Milkman Logo" />
+        <span>Milkman Service</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#" id="loginBtn">Login</a></li>
+
+        <li><a href="#delivery">Delivery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#login" class="btn">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Pure & Fresh Milk Everyday</h1>
+      <p>Trusted delivery service at your doorstep</p>
+      <a href="#services" class="btn-primary">Explore Services</a>
+    </div>
+    <div class="hero-image">
+      <img src="assets/images/milk-bottle.jpg" alt="Milk Bottle" />
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Daily Delivery</h3>
+        <p>On-time milk delivery every morning.</p>
+      </div>
+      <div class="card">
+        <h3>Subscription</h3>
+        <p>Flexible weekly & monthly plans.</p>
+      </div>
+      <div class="card">
+        <h3>100% Quality</h3>
+        <p>Pure, hygienic, and farm-fresh milk.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Delivery -->
+  <section id="delivery" class="section alt-bg">
+    <div class="delivery-flex">
+      <div class="delivery-text">
+        <h2>Safe & Fast Delivery</h2>
+        <p>Our delivery partners ensure safe and quick supply every day.</p>
+      </div>
+      <div class="delivery-img">
+        <img src="assets/images/delivery.jpg" alt="Delivery" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn-primary">Send</button>
+    </form>
+  </section>
+
+  <!-- Login -->
+  <section id="login" class="section alt-bg">
+    <h2>User Login</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Username" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit" class="btn-primary">Login</button>
+    </form>
+  </section>
+  <!-- Login Modal -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </div>
+</div>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Milkman Service Portal</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
